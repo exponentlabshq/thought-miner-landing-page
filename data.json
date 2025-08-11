@@ -1,0 +1,43 @@
+{
+    "hero": {
+      "title": "ProductiveMiner: Master the Force of Computation",
+      "subtitle": "Like Yoda channeling the Force from chaos to balance, we transform proof-of-work into productive scientific discovery with real-world value.",
+      "cta": {
+        "text": "Build the Future",
+        "url": "#contact"
+      },
+      "image": "https://via.placeholder.com/1200x600?text=Galactic+Horizon"
+    },
+    "pitch": {
+      "bigIdea": "Imagine a lone Jedi on a treacherous cliff — hands gripping ancient ledges, the Force trembling within, wind howling — every step deliberate, every gain purposeful. That’s Bitcoin. Now envision Yoda leading a team of Jedi, scientists, and engineers. They’re not just ascending — they’re harnessing the Force as they go, unlocking hidden crystals of knowledge, and forging a path for the galaxy. That’s ProductiveMiner — the world’s first blockchain where the ascent itself yields real scientific breakthroughs.",
+      "narrative": "For 15 years, blockchain has been a lightsaber swinging at shadows: Bitcoin — solve arbitrary puzzles, forge digital scarcity. Ethereum — unleash smart contracts, but still consume energy without external impact. Solana — accelerate the duel, yet the battle remains symbolic. Stacks — draw from Bitcoin’s power, but the Force is untapped. Trillions of watt-hours expended, and the galaxy gains only more chains. Meanwhile, scientists are trapped in bureaucratic hyperspace, underfunded, awaiting eons for grants to advance cryptography, protein folding, or climate simulations.",
+      "marketForces": "Three cosmic forces collide now: Wasted computational midichlorians — Blockchains squander cycles on futile proofs. AI & research black holes — Discoveries demand vast computation and decentralized trust. Craving for enlightened assets — Investors seek yields with galactic impact. This convergence creates a topos — a nexus where opportunity's gravity pulls toward those who redirect blockchain energy into verifiable progress.",
+      "opportunitySpace": "ProductiveMiner merges proof-of-work with a proof-of-stake layer on genuine mathematical quests. Every hash not only guards the ledger — it unveils new truths. Discoveries are etched, timestamped, and monetized in the network. The system evolves, growing wiser, swifter, more fortified. It’s like converting every mining rig into a Jedi Temple of innovation.",
+      "interest": "Who feels the pull? Miners — Dual rewards from security and scientific yields. Researchers — Instant galactic compute, no central overlords. Investors — The premier crypto with innate value genesis. The masses — Accelerated wisdom without imperial taxes or red tape.",
+      "prize": "The first network where ledger defense also heals worlds, predicts plagues, fortifies codes, and charts climates — and you’re rewarded for it. This spans trillion-credit realms: Scientific funding (~$2.5T global) Blockchain market cap (~$4T) High-performance computing (~$60B and expanding).",
+      "time": "The moment is upon us. In the past 18 months, AI’s hunger for compute has doubled every 4 moons. Bitcoin’s energy drain peaks. The portal to redirect this power closes soon — entrenched systems resist change. ProductiveMiner ignites before the dark side prevails.",
+      "morality": "We’ve ignited worlds’ compute for vain riddles while climate storms, pandemics, and cyber sieges rage. The Force will not absolve us if we can bend this energy to enlightenment — and refuse.",
+      "exeunt": "This is no mere token. It’s the dawn where we cease scaling illusory peaks and begin forging reality. Bitcoin decentralized trust. ProductiveMiner decentralizes progress. The query remains: Watch Jedi climb, will you… …or forge the hyperlane?"
+    },
+    "comparison": {
+      "headers": ["Feature / Aspect", "Bitcoin", "Ethereum", "Solana", "Stacks", "ProductiveMiner ($MINED)"],
+      "rows": [
+        ["Consensus Mechanism", "Proof-of-Work (SHA-256)", "Proof-of-Stake (since Ethereum 2.0)", "Proof-of-Stake + Proof-of-History", "Proof-of-Transfer (anchors to Bitcoin)", "Dual-layer Proof-of-Work + Proof-of-Stake for mathematical computations"],
+        ["Primary Utility", "Peer-to-peer currency, store of value", "Smart contracts, decentralized apps (DApps)", "High-speed smart contracts and DApps", "Bitcoin-native smart contracts", "Scientific computation + blockchain security + decentralized payments"],
+        ["Computation Type", "Arbitrary hash puzzles", "General-purpose computation (EVM)", "Optimized high-throughput computation", "Clarity smart contract execution tied to Bitcoin", "Real mathematical computations with scientific value"],
+        ["Throughput (TPS)", "~7 TPS", "~15–30 TPS (Layer 1)", "~65,000 TPS (theoretical)", "Limited by Bitcoin’s block time", "Dependent on complexity of mathematical computations, but adaptive optimization built in"],
+        ["Security Model", "Network hash power", "Staked ETH validators", "Staked SOL validators + time verification", "Bitcoin security via PoX", "Bitcoin-like hash security + computational result validation"],
+        ["Innovation Driver", "Monetary decentralization", "Decentralized world computer", "High throughput, low latency", "Smart contracts secured by Bitcoin", "Direct funding of scientific advancement through mining rewards"],
+        ["Attack Resistance", "51% hash power", "33% validator collusion", "Validator collusion + network downtime", "Tied to Bitcoin’s PoW security", "Resistant via dual consensus layers + learning from attacks"],
+        ["Economic Model", "Block rewards + transaction fees", "Gas fees + block rewards", "Low gas fees, validator rewards", "BTC rewards via PoX participation", "Subsidized by computational utility + unlimited bit scaling"],
+        ["Data Stored On-chain", "Transactions", "Transactions + smart contract states", "Transactions + smart contract states", "Clarity contract states + BTC transactions", "Transactions + stored mathematical discoveries/results"],
+        ["Sustainability", "Energy-intensive PoW", "Lower energy PoS", "Lower energy PoS", "Moderate (inherits Bitcoin energy profile)", "Productive energy use for real scientific progress"]
+      ]
+    },
+    "bio": "For the past decade, as a Grant Writer, I’ve worked on projects that have attracted between $100k-$100M of funding for Disaster Recovery, Economic Development & Housing, Parks & Recreation, Municipalities, etc. I’m an International Affairs graduate from George Washington University. I’ve seen the full lifecycle of projects going from ideation to breaking ground to construction. ThoughtMiner started as an Op-Ed for an Energy Resources class where I argued that Bitcoin represents a risk that cannot be destroyed…but can be transformed.",
+    "contact": {
+      "title": "Join the Alliance",
+      "description": "Connect with us to explore investment opportunities.",
+      "formEndpoint": "#"
+    }
+  }

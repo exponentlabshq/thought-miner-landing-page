@@ -1,0 +1,218 @@
+/* Global Styles (Tesla/Apple-inspired: Minimalist, high-contrast; Star Wars touch: Starry bg, glowing accents) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #fff;
+    background: #000;
+    line-height: 1.6;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  @keyframes glow {
+    0% { text-shadow: 0 0 5px #00f; }
+    50% { text-shadow: 0 0 15px #00f; }
+    100% { text-shadow: 0 0 5px #00f; }
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://via.placeholder.com/1200x600?text=Galactic+Horizon');
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    animation: fadeIn 1s ease;
+  }
+  
+  .hero__title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    animation: glow 2s infinite;
+  }
+  
+  .hero__subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 2rem;
+  }
+  
+  .hero__cta {
+    padding: 1rem 2rem;
+    background-color: #00f;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    transition: background-color 0.3s;
+  }
+  
+  .hero__cta:hover {
+    background-color: #0055ff;
+  }
+  
+  /* Pitch Section */
+  .pitch {
+    padding: 4rem 0;
+    background-color: #111;
+  }
+  
+  .pitch__section {
+    margin-bottom: 3rem;
+  }
+  
+  .pitch__section-title {
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #00f;
+  }
+  
+  .pitch__section-text {
+    font-size: 1.1rem;
+    color: #ccc;
+    animation: fadeIn 1s ease;
+  }
+  
+  /* Comparison Section */
+  .comparison {
+    padding: 4rem 0;
+    background-color: #000;
+  }
+  
+  .comparison__title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #00f;
+  }
+  
+  .comparison__table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow-x: auto;
+    display: block;
+  }
+  
+  .comparison__table th, .comparison__table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #333;
+    color: #ccc;
+  }
+  
+  .comparison__table th {
+    background-color: #222;
+    font-weight: 600;
+  }
+  
+  .comparison__table tr {
+    animation: fadeIn 0.5s ease forwards;
+    opacity: 0;
+  }
+  
+  .comparison__table tr:nth-child(1) { animation-delay: 0.1s; }
+  .comparison__table tr:nth-child(2) { animation-delay: 0.2s; }
+  /* Add more for each row */
+  
+  /* Bio Section */
+  .bio {
+    padding: 4rem 0;
+    background-color: #111;
+  }
+  
+  .bio__title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #00f;
+  }
+  
+  .bio__text {
+    font-size: 1.1rem;
+    color: #ccc;
+    max-width: 800px;
+    margin: 0 auto;
+    animation: fadeIn 1s ease;
+  }
+  
+  /* Contact Section */
+  .contact {
+    padding: 4rem 0;
+    background-color: #000;
+  }
+  
+  .contact__title {
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 1rem;
+    color: #00f;
+  }
+  
+  .contact__description {
+    font-size: 1.1rem;
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #ccc;
+  }
+  
+  .contact__form {
+    max-width: 600px;
+    margin: 0 auto;
+  }
+  
+  .contact__form input, .contact__form textarea {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background-color: #222;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+  }
+  
+  .contact__form button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #00f;
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .contact__form button:hover {
+    background-color: #0055ff;
+  }
+  
+  /* Responsive Media Queries */
+  @media (max-width: 768px) {
+    .hero__title {
+      font-size: 2.5rem;
+    }
+    .pitch__section-title {
+      font-size: 1.8rem;
+    }
+    .comparison__table {
+      font-size: 0.9rem;
+    }
+  }
